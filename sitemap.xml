@@ -1,102 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://www.thinksday.org/</loc>
-    <lastmod>2026-06-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-
-  <url>
-    <loc>https://www.thinksday.org/files/Twisted-6-4-26.pdf</loc>
-    <lastmod>2026-06-04</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.thinksday.org/files/Beautiful-Souls-5-28-26.pdf</loc>
-    <lastmod>2026-05-28</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.thinksday.org/files/Golden-Crown-5-21-26.pdf</loc>
-    <lastmod>2026-05-21</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.thinksday.org/files/Jaffrey-5-14-26.pdf</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.thinksday.org/files/Show-and-Tell-5-7-26.pdf</loc>
-    <lastmod>2026-05-07</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.thinksday.org/files/Pussy-Willows-4-30-26.pdf</loc>
-    <lastmod>2026-04-30</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.thinksday.org/files/Persistence-4-23-26.pdf</loc>
-    <lastmod>2026-04-23</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.thinksday.org/files/Lichen-4-16-26.pdf</loc>
-    <lastmod>2026-04-16</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.thinksday.org/files/Dagny-4-9-26.pdf</loc>
-    <lastmod>2026-04-09</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.thinksday.org/files/Lassie-4-2-26.pdf</loc>
-    <lastmod>2026-04-02</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.thinksday.org/files/Samara-3-26-26.pdf</loc>
-    <lastmod>2026-03-26</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.thinksday.org/files/Marcescence-3-19-26.pdf</loc>
-    <lastmod>2026-03-19</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.thinksday.org/files/Little-Library-3-12-26.pdf</loc>
-    <lastmod>2026-03-12</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.8</priority>
-  </url>
-
+  <url><loc>https://www.thinksday.org/</loc></url>
+  <url><loc>https://www.thinksday.org/jordan-tupper.html</loc></url>
+  <url><loc>https://www.thinksday.org/files/The-Space-Between-the-Notes-12-10-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Its-a-Stretch-to-Get-There-12-3-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Thanks-Giving-11-26-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Quiet-Birdsong-11-19-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Allons-y-11-12-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Dont-Just-Do-Something-Stand-There-11-5-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Dark-Days-Ahead-10-29-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Whats-the-Point-10-22-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Glitterati-10-15-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Sacrifice-and-Honor-10-8-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Stepping-Down-10-1-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Hmmmmm-9-24-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Unexpected-Appearances-9-17-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Whether-It-Happened-or-Not-9-10-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Doomed-to-Make-Choices-9-3-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Shroom-to-Grow-8-27-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/A-Balanced-Diet-8-20-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Old-News-8-13-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Finger-Pointing-8-6-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Sauntering-7-30-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Sometimes-I-Forget-About-Anamnesis-7-23-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Good-Time-7-16-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/The-Sunflower-7-9-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/A-Boys-Will-7-2-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Lookout-Point-6-25-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Wooly-Bear-6-18-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Bug-Light-6-11-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Twisted-6-4-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Beautiful-Souls-5-28-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Golden-Crown-5-21-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Jaffrey-5-14-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Show-and-Tell-5-7-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Pussy-Willows-4-30-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Persistence-4-23-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Lichen-4-16-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Dagny-4-9-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Lassie-4-2-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Samara-3-26-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Marcescence-3-19-26.pdf</loc></url>
+  <url><loc>https://www.thinksday.org/files/Little-Library-3-12-26.pdf</loc></url>
 </urlset>
