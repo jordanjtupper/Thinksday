@@ -582,6 +582,12 @@
 
 /* Guest contribution byline */
 .latest-byline { margin: -0.35rem 0 0.65rem; color: #6b6458; font-family: Lora, Georgia, serif; font-size: 0.92rem; font-style: italic; }
+
+/* Two-page archive navigation */
+.archive-cta { text-align:center; padding: 2.05rem 0 1rem; border-top: 1px solid var(--rule); }
+.archive-cta .archive-button { font-size:.78rem; }
+.archive-cta-note { margin-top:.7rem; color:var(--muted); font-size:.84rem; line-height:1.6; }
+.archive-guest { font-size:.78em; font-weight:normal; color:var(--muted); }
 </style>
 </head>
 <body>
@@ -602,7 +608,7 @@
 <div class="origin-actions">
 <a class="text-link-button" href="#latest-thinksday">Read the latest</a>
 <a class="text-link-button secondary" href="#note-for-nat">Send Nat a note</a>
-</div>
+<a class="text-link-button secondary" href="archive.html">Full archive</a></div>
 </div>
 <section aria-labelledby="latest-heading" class="latest-feature" id="latest-thinksday">
 <div class="latest-copy">
@@ -620,255 +626,42 @@
 <img alt="Original photograph from Ben Tupper’s reflection on agency" class="latest-image" onclick="openLightbox('files/The_Ties_That_Bind.jpg', 'The Ties that bind…and set us free.')" src="files/The_Ties_That_Bind.jpg"/>
 </section>
 <main>
-<p class="section-label">Archive</p>
-<ul class="entries"><li class="entry"><img alt="Original score accompanying The Space Between the Notes" class="entry-thumb" loading="lazy" onclick="openLightbox('files/The_Space_Between_the_Notes.jpg', 'The Space Between the Notes')" src="files/The_Space_Between_the_Notes.jpg"/><span class="entry-date">December 10, 2026</span><span class="entry-title">The Space Between the Notes <small style="font-size:.8em;font-weight:normal;color:#6b6458">— Guest reflection by Jordan Tupper</small></span><a class="entry-link" href="files/The-Space-Between-the-Notes-12-10-26.pdf" rel="noopener" target="_blank">Read</a></li><li class="entry"><img alt="Original photograph of an orange cat stretching, accompanying Nat Tupper’s essay on integrity and flexibility" class="entry-thumb" loading="lazy" onclick="openLightbox('files/Its_a_Stretch_to_Get_There.jpg', 'It’s a stretch to get there.')" src="files/Its_a_Stretch_to_Get_There.jpg"/><span class="entry-date">December 3, 2026</span><span class="entry-title">It’s a stretch to get there.</span><a class="entry-link" href="files/Its-a-Stretch-to-Get-There-12-3-26.pdf" rel="noopener" target="_blank">Read</a></li><li class="entry"><img alt="Thanksgiving table with turkey and holiday dishes, accompanying Thanks-Giving" class="entry-thumb" loading="lazy" onclick="openLightbox('files/Thanks_Giving.jpg', 'Thanks-Giving')" src="files/Thanks_Giving.jpg"/><span class="entry-date">November 26, 2026</span><span class="entry-title">Thanks-Giving</span><a class="entry-link" href="files/Thanks-Giving-11-26-26.pdf" rel="noopener" target="_blank">Read</a></li><li class="entry"><img alt="Original photograph of four pale bluebird eggs found during fall birdhouse clean-up" class="entry-thumb" loading="lazy" onclick="openLightbox('files/Quiet_Birdsong.jpg', 'Quiet Birdsong')" src="files/Quiet_Birdsong.jpg"/><span class="entry-date">November 19, 2026</span><span class="entry-title">Quiet Birdsong</span><a class="entry-link" href="files/Quiet-Birdsong-11-19-26.pdf" rel="noopener" target="_blank">Read</a></li><li class="entry"><img alt="Original photograph of a sailboat underway, accompanying Allons-y! by Ben Tupper" class="entry-thumb" loading="lazy" onclick="openLightbox('files/Allons-y.jpg', 'Allons-y!')" src="files/Allons-y.jpg"/><span class="entry-date">November 12, 2026</span><span class="entry-title">Allons-y!</span><a class="entry-link" href="files/Allons-y-11-12-26.pdf" rel="noopener" target="_blank">Read</a></li><li class="entry"><img alt="Original photograph accompanying Don’t Just Do Something, Stand There!" class="entry-thumb" loading="lazy" onclick="openLightbox('files/Stand_Still.jpg', 'Don’t Just Do Something, Stand There!')" src="files/Stand_Still.jpg"/><span class="entry-date">November 5, 2026</span><span class="entry-title">Don’t Just Do Something, Stand There!</span><a class="entry-link" href="files/Dont-Just-Do-Something-Stand-There-11-5-26.pdf" rel="noopener" target="_blank"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read</a></li><li class="entry"><img alt="Dark Days Ahead" class="entry-thumb" loading="lazy" onclick="openLightbox('files/Dark_Days_Ahead.jpg', 'Dark Days Ahead')" src="files/Dark_Days_Ahead.jpg"/><span class="entry-date">October 29, 2026</span><span class="entry-title">Dark Days Ahead</span><a class="entry-link" href="files/Dark-Days-Ahead-10-29-26.pdf" rel="noopener" target="_blank"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read</a></li><li class="entry"><img alt="What’s the Point" class="entry-thumb" loading="lazy" onclick="openLightbox('files/Whats_the_Point.jpg', 'What’s the Point')" src="files/Whats_the_Point.jpg"/><span class="entry-date">October 22, 2026</span><span class="entry-title">What’s the Point</span><a class="entry-link" href="files/Whats-the-Point-10-22-26.pdf" rel="noopener" target="_blank"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read</a></li><li class="entry"><img alt="Glitterati" class="entry-thumb" loading="lazy" onclick="openLightbox('files/Glitterati.jpg', 'Glitterati')" src="files/Glitterati.jpg"/><span class="entry-date">October 15, 2026</span><span class="entry-title">Glitterati</span><a class="entry-link" href="files/Glitterati-10-15-26.pdf" rel="noopener" target="_blank"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read</a></li>
+<p class="section-label">Recent reflections</p>
+<ul class="entries"><li class="entry"><img alt="Original score accompanying The Space Between the Notes" class="entry-thumb" loading="lazy" onclick="openLightbox('files/The_Space_Between_the_Notes.jpg', 'The Space Between the Notes')" src="files/The_Space_Between_the_Notes.jpg"/><span class="entry-date">December 10, 2026</span><span class="entry-title">The Space Between the Notes <small style="font-size:.8em;font-weight:normal;color:#6b6458">— Guest reflection by Jordan Tupper</small></span><a class="entry-link" href="files/The-Space-Between-the-Notes-12-10-26.pdf" rel="noopener" target="_blank">Read</a></li><li class="entry"><img alt="Original photograph of an orange cat stretching, accompanying Nat Tupper’s essay on integrity and flexibility" class="entry-thumb" loading="lazy" onclick="openLightbox('files/Its_a_Stretch_to_Get_There.jpg', 'It’s a stretch to get there.')" src="files/Its_a_Stretch_to_Get_There.jpg"/><span class="entry-date">December 3, 2026</span><span class="entry-title">It’s a stretch to get there.</span><a class="entry-link" href="files/Its-a-Stretch-to-Get-There-12-3-26.pdf" rel="noopener" target="_blank">Read</a></li><li class="entry"><img alt="Thanksgiving table with turkey and holiday dishes, accompanying Thanks-Giving" class="entry-thumb" loading="lazy" onclick="openLightbox('files/Thanks_Giving.jpg', 'Thanks-Giving')" src="files/Thanks_Giving.jpg"/><span class="entry-date">November 26, 2026</span><span class="entry-title">Thanks-Giving</span><a class="entry-link" href="files/Thanks-Giving-11-26-26.pdf" rel="noopener" target="_blank">Read</a></li>
 <!-- ARCHIVE ENTRY — Honor 10/8/26 -->
-<li class="entry">
-<img alt="Honor" class="entry-thumb" onclick="openLightbox('files/Sacrifice_and_Honor.jpg', 'Honor')" src="files/Sacrifice_and_Honor.jpg"/>
-<span class="entry-date">October 8, 2026</span>
-<span class="entry-title">Honor</span>
-<a class="entry-link" href="files/Sacrifice-and-Honor-10-8-26.pdf" rel="noopener" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
+
 <!-- ★ NEW ENTRY — Hmmmmm 9/24/26 ★ -->
-<li class="entry">
-<img alt="Stepping Down" class="entry-thumb" onclick="openLightbox('files/Stepping_Down.jpg', 'Stepping Down')" src="files/Stepping_Down.jpg"/>
-<span class="entry-date">October 1, 2026</span>
-<span class="entry-title">Stepping Down</span>
-<a class="entry-link" href="files/Stepping-Down-10-1-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-  </a>
-</li><!-- ★ ARCHIVE ENTRY — Stepping Down 10/1/26 ★ --><li class="entry">
-<img alt="Hmmmmm" class="entry-thumb" onclick="openLightbox('files/Hmmmmm.jpg', 'Hmmmmm')" src="files/Hmmmmm.jpg"/>
-<span class="entry-date">September 24, 2026</span>
-<span class="entry-title">Hmmmmm</span>
-<a class="entry-link" href="files/Hmmmmm-9-24-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-  </a>
-</li>
+<!-- ★ ARCHIVE ENTRY — Stepping Down 10/1/26 ★ -->
 <!-- ★ ARCHIVE ENTRY — Hmmmmm 9/24/26 ★ -->
-<li class="entry">
-<img alt="Unexpected Appearances" class="entry-thumb" onclick="openLightbox('files/Unexpected_Appearances.jpg', 'Unexpected Appearances')" src="files/Unexpected_Appearances.jpg"/>
-<span class="entry-date">September 17, 2026</span>
-<span class="entry-title">Unexpected Appearances</span>
-<a class="entry-link" href="files/Unexpected-Appearances-9-17-26.pdf" target="_blank"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read</a>
-</li>
-<li class="entry">
-<img alt="Whether It Happened or Not" class="entry-thumb" onclick="openLightbox('files/Whether_It_Happened_or_Not.jpg', 'Whether It Happened or Not')" src="files/Whether_It_Happened_or_Not.jpg"/>
-<span class="entry-date">September 10, 2026</span>
-<span class="entry-title">Whether It Happened or Not</span>
-<a class="entry-link" href="files/Whether-It-Happened-or-Not-9-10-26.pdf" target="_blank"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read</a>
-</li>
-<li class="entry">
-<img alt="Doomed to Make Choices" class="entry-thumb" onclick="openLightbox('files/Doomed_to_Make_Choices.jpg', 'Doomed to Make Choices')" src="files/Doomed_to_Make_Choices.jpg"/>
-<span class="entry-date">September 3, 2026</span>
-<span class="entry-title">Doomed to Make Choices</span>
-<a class="entry-link" href="files/Doomed-to-Make-Choices-9-3-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="Shroom to Grow" class="entry-thumb" onclick="openLightbox('files/Shroom_to_Grow.jpg', 'Shroom to Grow')" src="files/Shroom_to_Grow.jpg"/>
-<span class="entry-date">August 27, 2026</span>
-<span class="entry-title">Shroom to Grow</span>
-<a class="entry-link" href="files/Shroom-to-Grow-8-27-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="A Balanced Diet" class="entry-thumb" onclick="openLightbox('files/A_Balanced_Diet.jpg', 'A Balanced Diet')" src="files/A_Balanced_Diet.jpg"/>
-<span class="entry-date">August 20, 2026</span>
-<span class="entry-title">A Balanced Diet</span>
-<a class="entry-link" href="files/A-Balanced-Diet-8-20-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="Old News" class="entry-thumb" onclick="openLightbox('files/Old_News.jpg', 'Old News')" src="files/Old_News.jpg"/>
-<span class="entry-date">August 13, 2026</span>
-<span class="entry-title">Old News</span>
-<a class="entry-link" href="files/Old-News-8-13-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="Finger Pointing" class="entry-thumb" onclick="openLightbox('files/Finger_Pointing.jpg', 'Finger Pointing')" src="files/Finger_Pointing.jpg"/>
-<span class="entry-date">August 6, 2026</span>
-<span class="entry-title">Finger Pointing</span>
-<a class="entry-link" href="files/Finger-Pointing-8-6-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="Terre Sainte ou sans Terre?" class="entry-thumb" onclick="openLightbox('files/Sauntering.jpg', 'Terre Sainte ou sans Terre?')" src="files/Sauntering.jpg"/>
-<span class="entry-date">July 30, 2026</span>
-<span class="entry-title">Terre Sainte ou sans Terre?</span>
-<a class="entry-link" href="files/Sauntering-7-30-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="Sometimes I forget about anamnesis" class="entry-thumb" onclick="openLightbox('files/Anamnesis.jpg', 'Sometimes I forget about anamnesis')" src="files/Anamnesis.jpg"/>
-<span class="entry-date">July 23, 2026</span>
-<span class="entry-title">Sometimes I forget about anamnesis</span>
-<a class="entry-link" href="files/Sometimes-I-Forget-About-Anamnesis-7-23-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="Good Time" class="entry-thumb" onclick="openLightbox('files/Good_Time.jpg', 'Good Time')" src="files/Good_Time.jpg"/>
-<span class="entry-date">July 16, 2026</span>
-<span class="entry-title">Good Time</span>
-<a class="entry-link" href="files/Good-Time-7-16-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="The Sunflower" class="entry-thumb" onclick="openLightbox('files/The_Sunflower.jpg', 'The Sunflower')" src="files/The_Sunflower.jpg"/>
-<span class="entry-date">July 9, 2026</span>
-<span class="entry-title">The Sunflower</span>
-<a class="entry-link" href="files/The-Sunflower-7-9-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="A Boy's Will" class="entry-thumb" onclick="openLightbox('files/A_Boys_Will.jpg', 'A Boy\'s Will')" src="files/A_Boys_Will.jpg"/>
-<span class="entry-date">July 2, 2026</span>
-<span class="entry-title">A Boy's Will</span>
-<a class="entry-link" href="files/A-Boys-Will-7-2-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="Lookout Point" class="entry-thumb" onclick="openLightbox('files/Lookout_Point.jpg', 'Lookout Point')" src="files/Lookout_Point.jpg"/>
-<span class="entry-date">June 25, 2026</span>
-<span class="entry-title">Lookout Point</span>
-<a class="entry-link" href="files/Lookout-Point-6-25-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="Wooly Bear" class="entry-thumb" onclick="openLightbox('files/Wooly_Bear.jpg', 'Wooly Bear')" src="files/Wooly_Bear.jpg"/>
-<span class="entry-date">June 18, 2026</span>
-<span class="entry-title">Wooly Bear</span>
-<a class="entry-link" href="files/Wooly-Bear-6-18-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="Bug Light" class="entry-thumb" onclick="openLightbox('files/Bug_Light.jpg', 'Bug Light')" src="files/Bug_Light.jpg"/>
-<span class="entry-date">June 11, 2026</span>
-<span class="entry-title">Bug Light</span>
-<a class="entry-link" href="files/Bug-Light-6-11-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="Twisted" class="entry-thumb" onclick="openLightbox('files/June4.jpg', 'Twisted')" src="files/June4.jpg"/>
-<span class="entry-date">June 4, 2026</span>
-<span class="entry-title">Twisted</span>
-<a class="entry-link" href="files/Twisted-6-4-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="Beautiful Souls" class="entry-thumb" onclick="openLightbox('files/Beautiful_Souls.jpg', 'Beautiful Souls')" src="files/Beautiful_Souls.jpg"/>
-<span class="entry-date">May 28, 2026</span>
-<span class="entry-title">Beautiful Souls</span>
-<a class="entry-link" href="files/Beautiful-Souls-5-28-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="Golden Crown" class="entry-thumb" onclick="openLightbox('files/Golden_Crown.jpg', 'Golden Crown')" src="files/Golden_Crown.jpg"/>
-<span class="entry-date">May 21, 2026</span>
-<span class="entry-title">Golden Crown</span>
-<a class="entry-link" href="files/Golden-Crown-5-21-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="Jaffrey" class="entry-thumb" onclick="openLightbox('files/Jaffrey.jpg', 'Jaffrey')" src="files/Jaffrey.jpg"/>
-<span class="entry-date">May 14, 2026</span>
-<span class="entry-title">Jaffrey</span>
-<a class="entry-link" href="files/Jaffrey-5-14-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="Show and Tell" class="entry-thumb" onclick="openLightbox('files/Show_and_tell.jpg', 'Show and Tell')" src="files/Show_and_tell.jpg"/>
-<span class="entry-date">May 7, 2026</span>
-<span class="entry-title">Show and Tell</span>
-<a class="entry-link" href="files/Show-and-Tell-5-7-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="Pussy Willows" class="entry-thumb" onclick="openLightbox('files/Pussy_Willows.jpg', 'Pussy Willows')" src="files/Pussy_Willows.jpg"/>
-<span class="entry-date">April 30, 2026</span>
-<span class="entry-title">Pussy Willows</span>
-<a class="entry-link" href="files/Pussy-Willows-4-30-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="Persistence" class="entry-thumb" onclick="openLightbox('files/Persistence.jpg', 'Persistence')" src="files/Persistence.jpg"/>
-<span class="entry-date">April 23, 2026</span>
-<span class="entry-title">Persistence</span>
-<a class="entry-link" href="files/Persistence-4-23-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="Lichen" class="entry-thumb" onclick="openLightbox('files/Lichen.jpg', 'Lichen')" src="files/Lichen.jpg"/>
-<span class="entry-date">April 16, 2026</span>
-<span class="entry-title">Lichen</span>
-<a class="entry-link" href="files/Lichen-4-16-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="Dagny Waits Patiently" class="entry-thumb" onclick="openLightbox('files/Dagny.jpg', 'Dagny Waits Patiently')" src="files/Dagny.jpg"/>
-<span class="entry-date">April 9, 2026</span>
-<span class="entry-title">Dagny Waits Patiently</span>
-<a class="entry-link" href="files/Dagny-4-9-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="Lassie Come Home" class="entry-thumb" onclick="openLightbox('files/Lassie.jpg', 'Lassie Come Home')" src="files/Lassie.jpg"/>
-<span class="entry-date">April 2, 2026</span>
-<span class="entry-title">Lassie Come Home!</span>
-<a class="entry-link" href="files/Lassie-4-2-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="Samara" class="entry-thumb" onclick="openLightbox('files/Samara.jpg', 'Samara')" src="files/Samara.jpg"/>
-<span class="entry-date">March 26, 2026</span>
-<span class="entry-title">Samara</span>
-<a class="entry-link" href="files/Samara-3-26-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="Marcescence" class="entry-thumb" onclick="openLightbox('files/Marcescence.jpg', 'Marcescence')" src="files/Marcescence.jpg"/>
-<span class="entry-date">March 19, 2026</span>
-<span class="entry-title">Marcescence</span>
-<a class="entry-link" href="files/Marcescence-3-19-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-<li class="entry">
-<img alt="Dog at the Little Library" class="entry-thumb" onclick="openLightbox('files/Little_Library.jpg', 'Dog at the Little Library')" src="files/Little_Library.jpg"/>
-<span class="entry-date">March 12, 2026</span>
-<span class="entry-title">Dog at the Little Library</span>
-<a class="entry-link" href="files/Little-Library-3-12-26.pdf" target="_blank">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M4 12h8M8 4v8M5 7l3-3 3 3"></path></svg>Read
-        </a>
-</li>
-</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</ul><div class="archive-cta"><a class="text-link-button archive-button" href="archive.html">Browse the complete archive</a><p class="archive-cta-note">Every Thinksday, from the newest reflections back to the beginning.</p></div>
 </main>
 <!-- Comment Section -->
 <div class="comment-section" id="note-for-nat">
